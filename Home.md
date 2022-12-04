@@ -18,7 +18,7 @@ TC #|TC name | Test steps | Expected result
 ## Reports
 ![Report](https://user-images.githubusercontent.com/119745521/205503541-e87aea60-c062-462e-98bb-1f6ec87e5832.png)
 <br />
-[TestLodge_ SauceDemo - SwagLabTestRun (11_15_2022 4_16_11 AM).pdf]
+[Test Results - 11_15_2022.]
 (https://github.com/SaleYo/SwagLabs/files/10148771/TestLodge_.SauceDemo.-.SwagLabTestRun.11_15_2022.4_16_11.AM.pdf)
 
 
