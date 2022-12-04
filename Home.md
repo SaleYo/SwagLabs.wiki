@@ -16,8 +16,12 @@ TC #|TC name | Test steps | Expected result
 5.| CheckOut | 1. User is already Logged In <br />2. User is on PLP page<br />3. Click on "Add to cart" button on "Sauce Labs Backpack" product <br />4. Click on "Shopping Cart" button <br />5. Click on "Checkout" button <br />6. Enter valid "First Name" (Aleksandar) <br />7. Enter valid "Last Name" (Jovanovic) <br />8. Enter valid "Postal Code" (11000) <br />9. Click on "Checkout" button <br />10. Click on "Finish" button | User successfully bought product.<br />Message "THANK YOU FOR YOUR ORDER" should appear |
 
 ## Reports
+![Report](https://user-images.githubusercontent.com/119745521/205503541-e87aea60-c062-462e-98bb-1f6ec87e5832.png)
+<br />
+[TestLodge_ SauceDemo - SwagLabTestRun (11_15_2022 4_16_11 AM).pdf]
+(https://github.com/SaleYo/SwagLabs/files/10148771/TestLodge_.SauceDemo.-.SwagLabTestRun.11_15_2022.4_16_11.AM.pdf)
 
-[TestLodge_ SauceDemo - SwagLabTestRun (11_15_2022 4_16_11 AM).pdf](https://github.com/SaleYo/SwagLabs/files/10148771/TestLodge_.SauceDemo.-.SwagLabTestRun.11_15_2022.4_16_11.AM.pdf)
+
 
 
 
