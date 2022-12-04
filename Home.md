@@ -1,4 +1,4 @@
-# Welcome to the SwagLabs wiki!
+# Welcome to the SwagLabs wiki
 
 ## Introduction
 This project is created as final exam for QA and testing course. The main goal was to write test scenarios which test SwagLabs web page with automation tools. With Selenium, TestNg and Java are covered below mentioned scenarios.
@@ -16,7 +16,10 @@ TC #|TC name | Test steps | Expected result
 4.| PLP Sorting Low to High |1. User is already Logged In <br />2. User is on Home Page <br />3. Click on "Product sort container" button <br />4. In Dropdown menu select "Name (Z to A)"| Products are listed and rearranged by alphabet Z to A method. |
 5.| CheckOut | <br />1. User is already Logged In <br />2. User is on PLP page<br />3. Click on "Add to cart" button on "Sauce Labs Backpack" product <br />4. Click on "Shopping Cart" button <br />5. Click on "Checkout" button <br />6. Enter valid "First Name" (Aleksandar) <br />7. Enter valid "Last Name" (Jovanovic) <br />8. Enter valid "Postal Code" (11000) <br />9. Click on "Checkout" button <br />10. Click on "Finish" button | User successfully bought product.<br />Message "THANK YOU FOR YOUR ORDER" should appear |
 
-##Reports
+## Reports
+
+[TestLodge_ SauceDemo - SwagLabTestRun (11_15_2022 4_16_11 AM).pdf](https://github.com/SaleYo/SwagLabs/files/10148771/TestLodge_.SauceDemo.-.SwagLabTestRun.11_15_2022.4_16_11.AM.pdf)
+
 
 
 
